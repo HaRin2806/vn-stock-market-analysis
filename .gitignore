@@ -1,18 +1,45 @@
-# Virtual environment
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
 env/
+ENV/
 
-# Data thô, không commit
-data/raw/
+# Environment variables
+.env
+.env.*
 
-# Jupyter checkpoints
+# ==========================
+# Jupyter Notebook
+# ==========================
 .ipynb_checkpoints/
 
-# Python cache
-__pycache__/
-*.pyc
+# ==========================
+# Data
+# ==========================
+data/raw/
+*.db
+*.sqlite
+*.sqlite3
 
-# Env variables (nếu có API key)
-.env
-
-# VS Code settings (tuỳ chọn, có thể bỏ nếu muốn share settings)
+# ==========================
+# VS Code
+# ==========================
 .vscode/
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# OS files
+# ==========================
+.DS_Store
+Thumbs.db
