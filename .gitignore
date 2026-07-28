@@ -1,0 +1,18 @@
+# Virtual environment
+env/
+
+# Data thô, không commit
+data/raw/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Env variables (nếu có API key)
+.env
+
+# VS Code settings (tuỳ chọn, có thể bỏ nếu muốn share settings)
+.vscode/
